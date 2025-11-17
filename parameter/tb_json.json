@@ -1,0 +1,12 @@
+{
+	"tables": {
+		"tabela_um": {
+			"tb_name": "users",
+			"columns": ["id", "name", "email", "created_at"]
+		},
+		"tabela_dois": {
+			"tb_name": "orders",
+			"columns": ["order_id", "user_id", "amount", "order_date"]
+		}
+    }
+}
